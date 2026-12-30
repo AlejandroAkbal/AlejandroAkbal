@@ -28,3 +28,4 @@ All web tools below run client-side in your browser with zero file uploads, ads,
 | [Verso](https://github.com/AlejandroAkbal/Verso) | TypeScript, Expo | Local-first OPDS e-book reader for iOS and Android |
 | [chim](https://github.com/AlejandroAkbal/chim) | Python, MCP | Headless byte-level editor and MCP server for Skyrim SE plugins and save files |
 | [ente-import-watchdog](https://github.com/AlejandroAkbal/ente-import-watchdog) | Python | Watchdog script that restarts the Ente Photos desktop app automatically when large imports crash |
+| [Review Studio](https://github.com/AlejandroAkbal/review-studio) | Node.js, MCP | Local-first visual and voice review proxy for AI agents with side-by-side comparison, CSS selectors, ink drawings, CLI, and MCP |
